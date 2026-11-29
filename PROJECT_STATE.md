@@ -316,3 +316,16 @@ Preliminary review only. The project is intentionally designed around metadata/s
 7. Run the first physical Android-device playback test: configure Spotify, authorize, arm, baseline one URI, inject a changed second URI, and confirm the follower's Spotify app plays it.
 8. Develop the replacement Linux Rust/Tauri path in parallel using the same shared architecture and the approved cross-platform UI requirements.
 9. On a Mac/Xcode environment, build the same Tauri/Rust core with the Swift plugin and repeat the equivalent iOS physical-device test.
+
+## KDE Connect desktop-side command updater — November 29, 2026
+
+The owner requested a **single fish-compatible desktop script** that automatically updates the existing KDE Connect Run Commands presented on the Samsung phone, without handling or editing the phone. The following commands are to be retained/installed: **Follow Amanda**, **Follow Solomon** (`solomon20000000`), **Stop Following**, **Start Spotify / Track Mirror**, **Turn On Mirroring** (resume last selected listener), **Kill Spotify**, and **Restart Spotify** (kill then relaunch). The first three were documented working in October 2026; the four additional commands were not known to be previously installed.
+
+**Created and saved in the owner's ChatGPT Library:**
+- `/Track Mirror/update-track-mirror-kde.fish` — fully self-contained fish installer, SHA-256 `4be642dbb81741ad91b1cc9b58e8dcd9c59397eca7d63bc984d9def01f06faba`
+- `/Track Mirror/kde-connect-track-mirror.py` — readable Python updater source, SHA-256 `7e612c79c979fcf1ab922b302eaae63e1a41f34ffcf2aa7aa609992dc4aef9cb`
+
+Run from the Linux desktop, **without sudo**: `fish ~/Downloads/update-track-mirror-kde.fish`. The fish script embeds its complete Python updater and does not require downloads or access to GitHub. It detects existing paired KDE Connect device configs, preferring Samsung/Galaxy and any device with existing Track Mirror commands; preserves existing command UUIDs and other users' unrelated KDE Connect entries; creates a dated backup; installs `~/.local/bin/track-mirror-kde-control`; and sends KDE Connect's `org.kde.kdeconnect.config.configChanged` session D-Bus signal to refresh the phone's presented command list. It does not launch or kill Spotify while installing. The Kill/Restart action affects only the current user's `spotify` executable processes if deliberately invoked.
+
+**Tests performed in an isolated synthetic Linux environment:** the Python editor parsed an existing KDE `[General] commands="@ByteArray(... )"` configuration; updated the three pre-existing Track Mirror entries while preserving their keys and an unrelated Lock Screen entry; added the four new commands; wrote a verified updated file; created a backup; passed `bash -n` on the generated command helper; and a second run was idempotent with no duplicates. Python syntax passed. The *actual desktop, Samsung phone, KDE Connect session, and fish interpreter on the owner's machine have not been accessed or tested*, so real-world command execution remains to be validated when the owner runs the installer. The existing Track Mirror remote server must be installed for follow/stop/start workflows.
+
