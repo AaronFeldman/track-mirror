@@ -181,3 +181,9 @@ Owner reported (verbatim): “the last command took active listening away from t
 ## December 8, 2026 — Replicate remote controls to another paired phone
 
 Owner reported adding a second phone to KDE Connect and asked how to make the same command set, then approved a desktop one-command setup. Human-directed requirement: preserve the existing Track Mirror remote command set on another paired device. AI implementation chooses recognized helper commands only, rewrites destination-specific confirmation routing, preserves unrelated commands, and uses the existing status-device registry. No service or Spotify changes; live validation pending.
+
+## December 8, 2026 — All-phone or individual-phone deployment
+
+**Verbatim owner report and design direction:** “new phone works, can we make that a part of the implementation which chooses "all phones" or just a singular phone?”
+
+The owner confirmed successful live operation of the second-phone command-copy installation and originated the selectable deployment scope requirement. AI implemented an interactive All-or-individual-device selection, with explicit device names, a noninteractive equivalent, deterministic source selection when equivalent, and multi-destination backup/rollback. The choice concerns installing/updating commands, not revoking other paired devices or independent playback. Saved pairing metadata does not reliably identify phones; All includes all explicitly listed trusted paired devices. This implementation distinction is AI-selected and disclosed. The new updater has isolated test coverage but no live validation yet.
