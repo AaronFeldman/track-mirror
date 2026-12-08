@@ -5,7 +5,7 @@
   const TOPBAR_TEXT_CLASS = "track-mirror-topbar-visible-label";
 
   let enabled = localStorage.getItem(ENABLED_KEY) === "true";
-  let selectedFriend = localStorage.getItem(TARGET_KEY) || "Amanda";
+  let selectedFriend = localStorage.getItem(TARGET_KEY) || "";
   let lastSeenUri = null;
   let lastPlayedUri = null;
   let lastResults = [];
@@ -398,11 +398,7 @@
     if (initial.length) {
       lastResults = initial;
       const names = friendNames(initial);
-      if (
-        !names.some(
-          (name) => name.toLowerCase() === selectedFriend.toLowerCase(),
-        ) && names.length
-      ) {
+      if (!selectedFriend && names.length) {
         selectedFriend = names[0];
         localStorage.setItem(TARGET_KEY, selectedFriend);
       }
