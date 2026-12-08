@@ -143,3 +143,26 @@ The code and implementation prose in this milestone were produced with AI assist
 The product concept, requested behavior, terminology, functional requirements, architectural constraints, portability requirements, mobile-priority decision, Rust preference, framework-independence requirement, and iterative design choices were supplied and directed by the repository owner. AI assistance is being used as a development tool for drafting, research, organization, and implementation support.
 
 This record should be updated when material product decisions, architecture changes, experiments, or implementation milestones occur. The record should distinguish repository-owner decisions and contributions from AI-generated implementation or prose, rather than overstating human authorship of material produced by AI assistance.
+
+
+## November–December 2026 — Human-directed product decisions (retrospective supplement, recorded December 8)
+
+**Provenance:** Reconstructed from the owner's Track Mirror instructions and dated entries in `PROJECT_STATE.md`; not a contemporaneous verbatim transcript. Earlier project-state commits remain unchanged.
+
+| Date | Owner's human contribution | AI-assisted implementation/design distinction |
+| --- | --- | --- |
+| October 24–26 | Prioritized lightweight phone remote control ahead of the full mobile app; desktop remains authoritative, phone can switch targets or stop following. | LAN bridge, service and protocol implementation. |
+| November 19 | Directed use of activity already visible for followed users. | Source normalization, research and draft event pipeline; authorized live mobile source not established. |
+| November 29 | Required remote Start, Restart, Kill and resume controls, automatic opening of Listening Activity on relevant commands, no phone-side editing, owner-executable standalone fish updater; rejected unnecessary ZIP packaging. | Qt configuration editor, signal helper and sidebar adapter. |
+| December 5–6 | Reported Daily Mix takeover; directed prevention of unwanted independent playback during mirroring and restoration of Listening Activity; required actual KDE Connect status, separate Play/Pause, and automatic dismissal of desktop controls after remote selection. | Guard logic, polling, acknowledgment, UI and recovery patches; several attempts introduced regressions. |
+| December 6–8 | Identified manual source changes that lock out playback, black Spotify window, and suspected continuous monitoring as a cause; performed live isolation tests; prioritized automatic access to Listening Activity and reliable mirroring over the incorrect OFF status label. | Diagnostic strategy, consolidated scanner, event-driven panel recovery and bounded retry mechanism. Root cause not uniquely proved. |
+| December 8 | Required maintenance of “See what your friends are playing” state; supplied local settings-source evidence. | Identified switch as active BuddyFeed panel state; implemented event-driven recovery rather than a separate persisted preference. |
+| December 8 | Required one-left-click copying of commands and script contents, alongside direct standalone script files. | Copy controls and packaging conventions. |
+| December 8 | Conceived optional “active listening only” mode: do not interrupt own music for inactive friends; automatically select the first active friend in Listening Activity. Directed Linux implementation first. | AI proposed retaining the active friend until inactive, conservative activity classification, selector implementation and tests. Live activity marker still unverified. |
+| December 8 | Required last chosen mode to survive restarts; insisted general installations derive friends from each user's Listening Activity rather than hard-coded personal names. | AI selected fresh-install Auto Select with mirroring OFF, persistent command cursor, stale command rejection and source corrections. Full generic packaging audit pending. |
+
+The owner reaffirmed the authorship-record requirement on December 8: **Verbatim:** “I hope you are continuing to record my decisions as human made”; “I hope you have been doing that the entire time”; “please make sure to do so from now on without any gaps”.
+
+**Mandatory ongoing procedure:** Record each material owner-originated decision, design preference, instruction, approval or correction when made, not merely at a later milestone. Update this authorship history and append the corresponding session record to `DEVELOPMENT_TRANSCRIPT.md` alongside the relevant `PROJECT_STATE.md` update. Before a session handoff or a response claiming a material implementation/decision has been recorded, verify the applicable entries were successfully committed. Preserve exact owner wording where available and appropriate for the public repository; explicitly label retrospective reconstructions and gaps. Distinguish human decisions from AI suggestions, human acceptance of an AI suggestion, AI-generated implementation and prose, and live user testing versus synthetic tests. Do not publish private details or secrets. If recording fails, disclose the gap and recover it explicitly when access is restored.
+
+This is an attribution record, not a claim that AI-generated code or this AI-drafted prose was independently authored by the owner, or a determination of copyrightability.
