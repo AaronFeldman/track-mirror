@@ -177,3 +177,7 @@ The owner identified a general-distribution concern with personal static KDE Fol
 ## December 8, 2026 — Permanent Auto Select remote shortcut
 
 Owner reported (verbatim): “the last command took active listening away from the kde connect menu”. The test cleanup deliberately removed the no-op test entry. The human-originated Auto Select mode and expectation of its availability in the phone controls are preserved. AI chose a focused permanent shortcut through the existing follow-server helper rather than restoring a fake command or introducing more monitoring. No dynamic production friend-list generation is claimed.
+
+## December 8, 2026 — Replicate remote controls to another paired phone
+
+Owner reported adding a second phone to KDE Connect and asked how to make the same command set, then approved a desktop one-command setup. Human-directed requirement: preserve the existing Track Mirror remote command set on another paired device. AI implementation chooses recognized helper commands only, rewrites destination-specific confirmation routing, preserves unrelated commands, and uses the existing status-device registry. No service or Spotify changes; live validation pending.
