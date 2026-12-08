@@ -166,3 +166,10 @@ The owner reaffirmed the authorship-record requirement on December 8: **Verbatim
 **Mandatory ongoing procedure:** Record each material owner-originated decision, design preference, instruction, approval or correction when made, not merely at a later milestone. Update this authorship history and append the corresponding session record to `DEVELOPMENT_TRANSCRIPT.md` alongside the relevant `PROJECT_STATE.md` update. Before a session handoff or a response claiming a material implementation/decision has been recorded, verify the applicable entries were successfully committed. Preserve exact owner wording where available and appropriate for the public repository; explicitly label retrospective reconstructions and gaps. Distinguish human decisions from AI suggestions, human acceptance of an AI suggestion, AI-generated implementation and prose, and live user testing versus synthetic tests. Do not publish private details or secrets. If recording fails, disclose the gap and recover it explicitly when access is restored.
 
 This is an attribution record, not a claim that AI-generated code or this AI-drafted prose was independently authored by the owner, or a determination of copyrightability.
+
+
+## December 8, 2026 — Dynamic phone friend commands and reusable testing
+
+**Human contribution (verbatim):** “Hold on, is the KDE connect commands for following dynamic, based on the active listener data from the follow-server?” The owner then asked “how do we test this though?” and approved the assistant's proposed staged simulation and live validation: “okay lets do that please”.
+
+The owner identified a general-distribution concern with personal static KDE Follow commands and approved testing data-driven command generation. The assistant proposed the simulation strategy, deterministic command IDs, retention on empty/offline data, safe no-op phone test rows and a reusable test harness. These are AI-assisted design/implementation decisions, not independently owner-originated code. Existing production commands have not been replaced; live phone validation remains pending.
