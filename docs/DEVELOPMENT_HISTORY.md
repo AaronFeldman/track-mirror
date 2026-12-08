@@ -173,3 +173,7 @@ This is an attribution record, not a claim that AI-generated code or this AI-dra
 **Human contribution (verbatim):** “Hold on, is the KDE connect commands for following dynamic, based on the active listener data from the follow-server?” The owner then asked “how do we test this though?” and approved the assistant's proposed staged simulation and live validation: “okay lets do that please”.
 
 The owner identified a general-distribution concern with personal static KDE Follow commands and approved testing data-driven command generation. The assistant proposed the simulation strategy, deterministic command IDs, retention on empty/offline data, safe no-op phone test rows and a reusable test harness. These are AI-assisted design/implementation decisions, not independently owner-originated code. Existing production commands have not been replaced; live phone validation remains pending.
+
+## December 8, 2026 — Permanent Auto Select remote shortcut
+
+Owner reported (verbatim): “the last command took active listening away from the kde connect menu”. The test cleanup deliberately removed the no-op test entry. The human-originated Auto Select mode and expectation of its availability in the phone controls are preserved. AI chose a focused permanent shortcut through the existing follow-server helper rather than restoring a fake command or introducing more monitoring. No dynamic production friend-list generation is claimed.
