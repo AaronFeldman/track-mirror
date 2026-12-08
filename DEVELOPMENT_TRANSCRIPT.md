@@ -260,3 +260,25 @@ Deliverable is self-contained `update-track-mirror-kde.fish`, mode 0700, SHA-256
 
 Tests: five pre-existing KDE INI/UUID/idempotency/error-path unit tests; new full install/repeat fixture with mock Spicetify passed; Node UI startup open/already-open tests passed; Python signal service localhost POST/GET/Origin restrictions passed; compressed standalone installer `--dry-run` passed. Fish interpreter and user's actual Spotify/KDE environment not available, so no live click demonstrated. Spicetify apply might reload Spotify; script itself does not kill Spotify until user selects Kill/Restart.
 
+
+## 2026-12-05 through 2026-12-08 — Stability recovery, active-listener mode and restart persistence
+
+**Retrospective reconstruction entered December 8 from the conversation and contemporaneous `PROJECT_STATE.md` commits; not a verbatim transcript.** The separate authorship history and this transcript had not been updated alongside every December project-state entry. This supplement does not backdate those updates.
+
+- December 5: owner required actual status within KDE Connect, distinct Play/Pause commands, and self-dismissal of the desktop controls. Owner reported Daily Mix displaced Listening Activity. AI-assisted playback guards, status and transport updates followed.
+- December 6: owner reported manual source changes stopped local playback, pressing Play immediately switched off, the blocking popup, then desktop freeze/crash. AI-assisted popup replacement, pause removal and rollback attempts did not establish stability.
+- December 7: owner clarified only Spotify turned black and supplied installed extension sources. AI-assisted consolidated scanner and bounded playback retries were delivered; later renderer unresponsiveness persisted.
+- December 8: owner supplied diagnostics and confirmed unmodified Spotify, Spicetify alone, local mirroring, and basic remote control with status service stopped each appeared stable. Owner questioned the correlation with continuous KDE monitoring. Observations narrowed the hypothesis but did not prove a unique cause. Owner required automatic Listening Activity access and maintenance of its associated setting; supplied installed settings code. AI-assisted bounded event-driven panel recovery followed. Owner reported apparent stability and working KDE commands, with OFF status indication incorrect; expressly deprioritized that issue.
+- December 8: owner required one-left-click copying of terminal commands and scripts.
+- December 8: owner originated optional active-listening-only mode with first active friend selection and preservation of own playback when nobody is active. AI proposed sticky selection until inactivity and conservative positive-activity gating. Owner directed Linux implementation first. Updater delivered; simulated tests recorded in project state, live activity marker validation pending.
+- December 8: owner required preservation of last selected mode and generic, dynamically discovered friend lists. AI-assisted updater corrects personal fallback and replay of acknowledged remote commands. Live restart validation pending; generic distribution audit pending.
+
+Detailed implementation, installer hashes, failures, test limitations and dated state commits remain in `PROJECT_STATE.md`. Earlier records are preserved. No claim is made that retrospective summaries are independently human-authored.
+
+## 2026-12-08 — Reaffirmed authorship record policy
+
+**Verbatim owner instructions:** “I hope you are continuing to record my decisions as human made”; “I hope you have been doing that the entire time”; “please make sure to do so from now on without any gaps”.
+
+Audit found original dedicated authorship history through October and transcript through November 29, while December decisions were recorded in dated project-state commits. The dedicated history and transcript are supplemented retrospectively rather than represented as contemporaneously complete.
+
+Owner directs continuous, gap-free recording going forward. Record material owner instructions, approvals and corrections as they arise; maintain the authorship history, chronological transcript and current state together, verify successful writes before claiming completion, and explicitly disclose any failures or unrecorded intervals. Separate owner-originated choices from AI-proposed choices, AI implementation and human live testing. Preserve exact wording when appropriate and identify reconstructions. Do not expose private information in this public repository.
