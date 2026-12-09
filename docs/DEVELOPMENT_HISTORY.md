@@ -203,3 +203,7 @@ Owner ran `spicetify apply` and supplied output: Spicetify v2.46.2, update offer
 ## December 9, 2026 — Owner's live startup installer diagnostic
 
 Owner supplied terminal output establishing successful copying of 11 commands to a second paired phone and successful Spicetify backup/apply. The first startup recovery updater refused installation with “Expected an existing owner-owned regular launcher”. Owner approved correcting the installer (“ok”). AI implemented creation of a missing canonical launcher and safe replacement of recognized owner-owned launcher symlinks, preserving the original target and rollback state. Exact launcher absence/type remains unverified; root-owned, broken or unrecognized targets are refused. No additional owner-originated technical implementation choices inferred. Live validation pending.
+
+## December 9, 2026 — Owner reports remote confirmation conflict
+
+Owner reports verbatim: “Getting track mirror request not confirmed superceded by another request messages from the server”. AI inspected prior delivered KDE confirmation helper and mode-persistence bridge. The exact warning is raised when server command_id exceeds the request's captured ID, before checking follow_ack and actual desktop state. This is an observed warning, not proof that two phones issued commands or that the startup updater caused it. AI proposes a finite read-only state trace before changes; no new implementation or owner design decision inferred.
