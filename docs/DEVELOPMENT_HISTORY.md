@@ -191,3 +191,7 @@ The owner confirmed successful live operation of the second-phone command-copy i
 ## December 9, 2026 — Desktop regression reported after multi-phone deployment
 
 Owner reported verbatim: “this installer removed the track mirror from the base computer”. This is the owner's live observation of a regression after running the All Phones updater; specific missing surface (Spotify topbar or desktop launcher) and causation have not yet been established. Owner's existing requirements to preserve desktop mirroring and working phone controls remain in force. AI inspected the exact delivered installer; its write paths are KDE device command configs, existing status registry, lock and backup files, not Spicetify or launcher files. Recommended targeted reapplication/relaunch, not a full reinstall. No verified recovery yet.
+
+### December 9, 2026 — Owner-supplied Spicetify diagnostic
+
+Owner ran `spicetify apply` and supplied output: Spicetify v2.46.2, update offered v2.46.7, `Spotify version and backup version are mismatched`, `Spotify client is in stock state`, and recommendation `spicetify backup apply`. This human-performed diagnostic establishes the unpatched client and backup mismatch, consistent with a Spotify update but not proof of its timing or cause. AI recommended closing Spotify and running `spicetify backup apply` before normal Track Mirror launch, deferring Spicetify upgrade to avoid additional variables. No runtime changes performed by assistant; recovery pending owner verification.
