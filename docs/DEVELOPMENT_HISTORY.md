@@ -195,3 +195,7 @@ Owner reported verbatim: “this installer removed the track mirror from the bas
 ### December 9, 2026 — Owner-supplied Spicetify diagnostic
 
 Owner ran `spicetify apply` and supplied output: Spicetify v2.46.2, update offered v2.46.7, `Spotify version and backup version are mismatched`, `Spotify client is in stock state`, and recommendation `spicetify backup apply`. This human-performed diagnostic establishes the unpatched client and backup mismatch, consistent with a Spotify update but not proof of its timing or cause. AI recommended closing Spotify and running `spicetify backup apply` before normal Track Mirror launch, deferring Spicetify upgrade to avoid additional variables. No runtime changes performed by assistant; recovery pending owner verification.
+
+## December 9, 2026 — Automatic recovery at desktop startup
+
+**Verbatim owner confirmation and approval:** “track mirror did return, lets do that”. The owner confirmed live restoration after the recommended Spicetify backup/apply recovery and approved automatic detection/recovery through the Track Mirror launcher. AI selected a bounded launch-time check, separated the existing Spotify update step from actual execution, verified installed extension injection, and implemented conservative failure handling with rollback of the launcher itself. This is an owner-approved feature, not an assertion that the implementation was independently human-authored. Automatic recovery has not yet been tested on the owner's real installation.
