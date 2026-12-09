@@ -199,3 +199,7 @@ Owner ran `spicetify apply` and supplied output: Spicetify v2.46.2, update offer
 ## December 9, 2026 — Automatic recovery at desktop startup
 
 **Verbatim owner confirmation and approval:** “track mirror did return, lets do that”. The owner confirmed live restoration after the recommended Spicetify backup/apply recovery and approved automatic detection/recovery through the Track Mirror launcher. AI selected a bounded launch-time check, separated the existing Spotify update step from actual execution, verified installed extension injection, and implemented conservative failure handling with rollback of the launcher itself. This is an owner-approved feature, not an assertion that the implementation was independently human-authored. Automatic recovery has not yet been tested on the owner's real installation.
+
+## December 9, 2026 — Owner's live startup installer diagnostic
+
+Owner supplied terminal output establishing successful copying of 11 commands to a second paired phone and successful Spicetify backup/apply. The first startup recovery updater refused installation with “Expected an existing owner-owned regular launcher”. Owner approved correcting the installer (“ok”). AI implemented creation of a missing canonical launcher and safe replacement of recognized owner-owned launcher symlinks, preserving the original target and rollback state. Exact launcher absence/type remains unverified; root-owned, broken or unrecognized targets are refused. No additional owner-originated technical implementation choices inferred. Live validation pending.
