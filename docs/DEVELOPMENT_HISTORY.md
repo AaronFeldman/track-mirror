@@ -207,3 +207,7 @@ Owner supplied terminal output establishing successful copying of 11 commands to
 ## December 9, 2026 — Owner reports remote confirmation conflict
 
 Owner reports verbatim: “Getting track mirror request not confirmed superceded by another request messages from the server”. AI inspected prior delivered KDE confirmation helper and mode-persistence bridge. The exact warning is raised when server command_id exceeds the request's captured ID, before checking follow_ack and actual desktop state. This is an observed warning, not proof that two phones issued commands or that the startup updater caused it. AI proposes a finite read-only state trace before changes; no new implementation or owner design decision inferred.
+
+### December 9, 2026 — Remote control failure confirmed by owner
+
+Owner is away from desktop and confirms the selected friend is not actually followed when the superseded-request warning appears (verbatim response to whether mirroring works despite warning: “No it does not”). This establishes a functional failure as reported by owner, not merely notification wording. Actual command sequence and renderer state remain unavailable. Investigate follow-server command sequencing, duplicate dispatch and persisted command cursor/acknowledgment behavior; do not presume any specific cause or suppress warnings. No changes made. Desktop diagnostic deferred until access is available.
