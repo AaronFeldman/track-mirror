@@ -531,3 +531,7 @@ Owner clarified that Spotify was deliberately stopped before collecting diagnost
 ### December 9, 2026 — Initial mirroring-OFF stability test
 
 Following the requested normal desktop startup with mirroring OFF, owner reports verbatim: “seems stable this way”. This is a preliminary human live observation, not proof of long-term stability or a unique crash cause. AI recommends testing ordinary named-friend mirroring directly on desktop next, without phone commands or Auto Select, to isolate playback from remote dispatch and automatic activity classification. No software or service changes made. Await live results.
+
+### December 9, 2026 — Active source unavailable during live testing
+
+Owner reports verbatim: “nobody is on to test this in that way”. Live named-friend track-change validation is blocked by lack of an active source. AI proposed testing Auto Select idle stability and noninterference, remote Auto Select/Stop state changes, and restart selection persistence independently; these do not validate actual active-source playback or handover. No runtime changes. A dedicated test account is a suggestion, not an owner decision.
