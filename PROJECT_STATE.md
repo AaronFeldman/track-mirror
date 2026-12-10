@@ -535,3 +535,7 @@ Following the requested normal desktop startup with mirroring OFF, owner reports
 ### December 9, 2026 — Active source unavailable during live testing
 
 Owner reports verbatim: “nobody is on to test this in that way”. Live named-friend track-change validation is blocked by lack of an active source. AI proposed testing Auto Select idle stability and noninterference, remote Auto Select/Stop state changes, and restart selection persistence independently; these do not validate actual active-source playback or handover. No runtime changes. A dedicated test account is a suggestion, not an owner decision.
+
+### December 9, 2026 — Successful remote switching retest
+
+Owner reports verbatim: “changed back and forth with the remote without problems”. This is positive human live-test evidence after restarting and isolating mirroring, with no active friend available. Remote mode switching appears functional again; exact commands, acknowledgment values and duration are not supplied. Earlier superseded-request warnings and crash remain unexplained; no permanent fix claimed. AI recommends idle Auto Select noninterference test with owner playing own music; active-source acquisition/handover and long-term stability remain unverified. No software or service changes made.
