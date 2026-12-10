@@ -519,3 +519,7 @@ Owner reports verbatim “yes it crashed” and confirms being at the server. Th
 ### December 9, 2026 — Owner-supplied partial crash diagnostic
 
 Owner supplied diagnostic tail: KDE status service `inactive`; startup recovery log records normal spotify-launcher --no-exec update checks at 18:52:23, 18:52:35, 18:52:45 EST, each reporting no update needed and all enabled Track Mirror extensions injected. No recovery/patch operation appears in the supplied lines. Three prelaunch checks within 22 seconds are observed, not proof of three successful Spotify launches or of crash causation. Earlier sections (follow-server state, process list, enabled extension names) were not supplied. AI requested a shorter read-only diagnostic for these missing sections before altering runtime. No software changes. Owner's observed test evidence preserved; exact cause remains unknown.
+
+### December 9, 2026 — Diagnostic interpretation corrected by owner
+
+Owner clarifies verbatim: “but I stopped it before running the commands”. The diagnostic was taken after deliberate Spotify shutdown, not during the failure. Absence of Spotify processes would therefore be expected and cannot establish crash behavior. AI recommends launching through the installed recovery launcher, initially without phone commands, to isolate desktop stability before remote and Auto Select testing. No runtime changes made; crash cause remains unknown.
