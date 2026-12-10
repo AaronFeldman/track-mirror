@@ -539,3 +539,7 @@ Owner reports verbatim: “nobody is on to test this in that way”. Live named-
 ### December 9, 2026 — Successful remote switching retest
 
 Owner reports verbatim: “changed back and forth with the remote without problems”. This is positive human live-test evidence after restarting and isolating mirroring, with no active friend available. Remote mode switching appears functional again; exact commands, acknowledgment values and duration are not supplied. Earlier superseded-request warnings and crash remain unexplained; no permanent fix claimed. AI recommends idle Auto Select noninterference test with owner playing own music; active-source acquisition/handover and long-term stability remain unverified. No software or service changes made.
+
+### December 9, 2026 — Crash recurs after successful remote retest
+
+Owner reports verbatim: “just crashed 2 seconds ago”. This establishes recurrence after preliminary OFF stability and successful remote switching, not a confirmed causal link to Auto Select, a remote command or any particular extension. AI requested immediate read-only process, localhost state, recent user-journal and coredump diagnostics before restart, to capture the actual failed state. Prioritize isolation and potential rollback to the last owner-reported stable desktop configuration; preserve phone configurations and keep continuous monitoring disabled. No runtime changes made. Crash mechanism and active mode at failure remain unverified.
