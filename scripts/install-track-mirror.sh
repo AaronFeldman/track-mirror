@@ -1,6 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Software rendering is the default for the spotify-launcher integration.
+keep_gpu_settings=false
+case "${1:-}" in
+  "") ;;
+  --keep-gpu-settings) keep_gpu_settings=true; shift ;;
+  *) printf 'Usage: %s [--keep-gpu-settings]\n' "$0" >&2; exit 2 ;;
+esac
+[[ $# -eq 0 ]] || { printf 'Unexpected arguments\n' >&2; exit 2; }
+
 APP_NAME="track-mirror"
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/$APP_NAME"
 BACKUP_DIR="$STATE_DIR/backups"
@@ -38,6 +47,12 @@ PREFS_PATH="$(spicetify config prefs_path 2>/dev/null | tail -n1 || true)"
 
 [[ -n "$SPOTIFY_PATH" ]] || fail "Spicetify spotify_path is not configured"
 [[ -e "$SPOTIFY_PATH" ]] || fail "Configured Spotify path does not exist: $SPOTIFY_PATH"
+
+# Only configure this particular Linux Spotify launcher, not other packaging.
+if [[ "$keep_gpu_settings" == false ]] && command -v spotify-launcher >/dev/null 2>&1; then
+  command -v python3 >/dev/null 2>&1 || { printf 'Python 3.11+ is required for GPU configuration (or use --keep-gpu-settings).\n' >&2; exit 1; }
+  python3 "$REPO_ROOT/scripts/configure_spotify_gpu.py"
+fi
 
 log "Saving Track Mirror recovery snapshot"
 printf '%s\n' "$SPICETIFY_VERSION" > "$SESSION_DIR/spicetify-version.txt"
