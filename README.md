@@ -82,6 +82,8 @@ bash scripts/install-desktop-launcher.sh
 
 This installs a per-user application entry named **Track Mirror** under `~/.local/share/applications` and a launcher command under `~/.local/bin`. The normal Spotify installation remains separate.
 
+On Linux systems using `spotify-launcher`, both `scripts/install-track-mirror.sh` and `scripts/install-desktop-launcher.sh` default to software rendering by adding `--disable-gpu` to the per-user launcher configuration. The helper requires Python 3.11 or newer, preserves existing launcher arguments, and backs up existing configuration before a change. If no user configuration exists, it inherits the system configuration. This affects all Spotify launches through `spotify-launcher` for that user, not just Track Mirror. It takes effect on the next Spotify launch; no restart is initiated by the helper. Pass `--keep-gpu-settings` to either installer to leave graphics settings untouched (it does not remove an existing flag). To undo the setting, remove only `--disable-gpu` from the argument array, or restore the printed backup after checking for later edits; if the installer created a new user config, removal restores inherited system defaults only if no later settings need preserving. Other Spotify packaging is not automatically configured.
+
 ## Rust development
 
 The repository root is a Cargo workspace. The framework-independent core can be tested with:
