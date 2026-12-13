@@ -271,3 +271,7 @@ Owner stated verbatim: “pretty sure leaving the gpu out of it would be the rig
 ### December 12, 2026 — Owner verifies GPU-disabled Spotify launch
 
 Owner supplied live process output confirming standalone `--disable-gpu` on the main Spotify process and `--disable-gpu-compositing` on the renderer, with Spotify 1.3.12.2781, Chromium 156.0.8078.80 and ozone-platform=x11. This verifies delivery of the intended graphics flags, unlike the prior URI argument. Owner performed the user-level configuration and restart. AI recommends normal use without further configuration changes to isolate this variable; earlier freeze was observed after approximately 13 minutes of process uptime. Long-term stability, exact graphics failure cause and Auto Select reinstatement remain unverified. No new code or service changes.
+
+## December 12, 2026 — Software rendering as Linux installation default
+
+**Verbatim owner instruction:** “Can we make the disabling of the GPU part of the installation routine?” This follows the owner's GPU-independent design preference and verified live flag delivery. Owner originated the installation requirement; AI selected the per-user TOML configuration helper, safe text edits verified by parsing, backups and optional --keep-gpu-settings. The opt-out and application to both Linux installers are AI implementation choices. Actual prolonged stability remains unverified; no claim that this solves the prior black screen. The setting affects all Spotify launches through spotify-launcher for the user, not solely Track Mirror.
